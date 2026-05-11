@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ScamShield | Digital Banking Fraud Awareness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="ScamShield home">
+          <span class="brand-mark">S</span>
+          <span>ScamShield</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#quiz">Quiz</a>
+          <a href="#scams">Scams</a>
+          <a href="#password">Password</a>
+          <a href="#help">Emergency</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <!-- Hero introduces the banking security theme and primary actions. -->
+        <section class="hero-section">
+          <div class="hero-ambient" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="hero-content reveal">
+            <p class="eyebrow">Digital Banking Security Lab</p>
+            <h1>Protect Yourself from Digital Banking Frauds</h1>
+            <p class="hero-typed">AI risk scan active • UPI shield online • OTP guard enabled</p>
+            <p class="hero-copy">
+              Learn to identify suspicious SMS alerts, fake UPI collect requests,
+              phishing emails, and OTP traps before they touch your money.
+            </p>
+
+            <div class="hero-actions">
+              <a class="primary-btn magnetic-btn" href="#quiz">
+                <span class="btn-icon">▶</span>
+                <span>Start Scam Quiz</span>
+              </a>
+              <a class="secondary-btn magnetic-btn" href="#help">
+                <span class="btn-icon">!</span>
+                <span>Emergency Actions</span>
+              </a>
+            </div>
+
+            <div class="trust-row" aria-label="Platform highlights">
+              <span>UPI-safe habits</span>
+              <span>OTP awareness</span>
+              <span>Phishing drills</span>
+            </div>
+          </div>
+
+          <div class="security-console reveal" aria-label="Cybersecurity dashboard preview">
+            <div class="console-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="shield-visual">
+              <div class="shield-core">₹</div>
+              <div class="scan-ring"></div>
+            </div>
+            <div class="console-grid">
+              <article>
+                <strong>Threat Scan</strong>
+                <span>12 risky signals blocked</span>
+              </article>
+              <article>
+                <strong>UPI Monitor</strong>
+                <span>Collect request verified</span>
+              </article>
+              <article>
+                <strong>OTP Guard</strong>
+                <span>No sharing recommended</span>
+              </article>
+              <article>
+                <strong>Link Check</strong>
+                <span>Domain mismatch detected</span>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats-band reveal" aria-label="ScamShield learning metrics">
+          <article>
+            <strong class="stat-number" data-target="4">0</strong>
+            <span>scenario types</span>
+          </article>
+          <article>
+            <strong class="stat-number" data-target="5">0</strong>
+            <span>major scam categories</span>
+          </article>
+          <article>
+            <strong class="stat-number" data-target="24" data-suffix="x7">0</strong>
+            <span>fraud response mindset</span>
+          </article>
+        </section>
+
+        <!-- JavaScript renders each fraud-awareness scenario and the answer panel. -->
+        <section id="quiz" class="section-block">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Interactive Drill</p>
+            <h2>Scam Detection Quiz</h2>
+            <p>
+              Review realistic digital banking examples and decide whether each
+              one is genuine or fraudulent.
+            </p>
+          </div>
+
+          <div class="quiz-layout reveal">
+            <div class="scenario-card">
+              <div class="scenario-meta">
+                <span id="scenarioType">Banking SMS</span>
+                <span id="scenarioCount">1 / 4</span>
+              </div>
+              <p id="scenarioText" class="scenario-text"></p>
+              <div class="choice-row">
+                <button class="choice-btn" data-choice="real">Real</button>
+                <button class="choice-btn danger" data-choice="fake">Fake</button>
+              </div>
+            </div>
+
+            <aside class="result-panel" aria-live="polite">
+              <p class="result-kicker">Your analysis</p>
+              <h3 id="resultTitle">Make a choice</h3>
+              <p id="resultExplanation">
+                Select Real or Fake to reveal the safety explanation, scam
+                indicators, and recommended action.
+              </p>
+              <div id="indicatorList" class="indicator-list"></div>
+              <button id="nextScenario" class="secondary-btn" type="button">
+                Next Scenario
+              </button>
+            </aside>
+          </div>
+        </section>
+
+        <section id="scams" class="section-block">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Fraud Map</p>
+            <h2>Common Banking Scams</h2>
+            <p>
+              The most frequent traps target urgency, trust, and confusion.
+              These cards show what to watch for.
+            </p>
+          </div>
+
+          <div class="scam-grid">
+            <article class="info-card reveal">
+              <span class="card-icon">OTP</span>
+              <h3>OTP Scams</h3>
+              <p>Fraudsters pose as bank staff and ask for OTPs to “verify” or “reverse” a transaction.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="card-icon">URL</span>
+              <h3>Phishing Links</h3>
+              <p>Fake login pages copy bank branding and steal usernames, PINs, card data, and passwords.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="card-icon">IVR</span>
+              <h3>Fake Support</h3>
+              <p>Attackers publish fake helpline numbers and request remote access apps or sensitive details.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="card-icon">QR</span>
+              <h3>QR Code Scams</h3>
+              <p>Scanning a QR code to “receive” money can trick users into authorizing payment instead.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="card-icon">UPI</span>
+              <h3>UPI Frauds</h3>
+              <p>Fake collect requests, screen sharing, and PIN prompts are used to move money instantly.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Password scoring runs locally in the browser; no password is submitted. -->
+        <section id="password" class="section-block password-section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Credential Health</p>
+            <h2>Password Security Checker</h2>
+            <p>
+              Test password strength locally in your browser. Nothing is sent to
+              any server.
+            </p>
+          </div>
+
+          <div class="password-card reveal">
+            <label for="passwordInput">Enter a sample password</label>
+            <div class="password-input-row">
+              <input
+                id="passwordInput"
+                type="password"
+                placeholder="Try a strong passphrase"
+                autocomplete="off"
+              />
+              <button id="togglePassword" type="button" aria-label="Show password">Show</button>
+            </div>
+            <div class="score-track" aria-hidden="true">
+              <span id="scoreFill"></span>
+            </div>
+            <div class="score-summary">
+              <strong id="scoreLabel">Score: 0 / 100</strong>
+              <span id="strengthLabel">Waiting for input</span>
+            </div>
+            <ul id="passwordTips" class="tips-list"></ul>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Safe Banking Playbook</p>
+            <h2>Banking Safety Tips</h2>
+          </div>
+
+          <div class="tips-grid">
+            <article class="tip-card reveal">
+              <h3>Never share OTP or UPI PIN</h3>
+              <p>Bank employees never ask for OTP, CVV, UPI PIN, or net banking passwords.</p>
+            </article>
+            <article class="tip-card reveal">
+              <h3>Inspect every link</h3>
+              <p>Use official apps or manually type bank URLs. Avoid shortened and misspelled domains.</p>
+            </article>
+            <article class="tip-card reveal">
+              <h3>Enable two-factor security</h3>
+              <p>Use app locks, device biometrics, transaction alerts, and strong account recovery settings.</p>
+            </article>
+            <article class="tip-card reveal">
+              <h3>Pause before payment</h3>
+              <p>Check receiver name, amount, and request type before entering a PIN or approving collect requests.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="help" class="section-block emergency-section">
+          <div class="emergency-panel reveal">
+            <div>
+              <p class="eyebrow">Mock Emergency Desk</p>
+              <h2>Act Fast After Suspected Fraud</h2>
+              <p>
+                This interface demonstrates the response flow a digital banking
+                awareness product could provide for urgent fraud situations.
+              </p>
+            </div>
+
+            <div class="emergency-actions">
+              <button type="button">Report Fraud</button>
+              <button type="button">Freeze Account</button>
+              <button type="button">Call 1930 Helpline</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="chatbot-widget" aria-live="polite">
+      <button
+        id="chatbotToggle"
+        class="chatbot-toggle"
+        type="button"
+        aria-label="Open ScamShield AI assistant"
+      >
+        AI
+      </button>
+
+      <section id="chatbotPanel" class="chatbot-panel" aria-label="ScamShield AI assistant">
+        <div class="chatbot-header">
+          <div>
+            <span class="chatbot-status"></span>
+            <strong>ScamShield AI</strong>
+            <p>Digital banking safety assistant</p>
+          </div>
+          <button id="chatbotClose" type="button" aria-label="Close assistant">×</button>
+        </div>
+
+        <div id="chatbotMessages" class="chatbot-messages"></div>
+
+        <div id="chatbotMenu" class="chatbot-menu">
+          <button type="button" data-bot-action="detect">Scam Detection</button>
+          <button type="button" data-bot-action="emergency">Emergency Help</button>
+          <button type="button" data-bot-action="tips">Banking Safety Tips</button>
+          <button type="button" data-bot-action="learn">Learn About Scams</button>
+        </div>
+
+        <form id="scamAnalyzerForm" class="scam-analyzer-form hidden">
+          <label for="scamMessageInput">Paste suspicious banking text</label>
+          <textarea
+            id="scamMessageInput"
+            rows="4"
+            placeholder="Example: Urgent! Your KYC expired. Click now to verify account..."
+          ></textarea>
+          <div class="chatbot-form-actions">
+            <button type="submit">Analyze Message</button>
+            <button id="cancelAnalyzer" type="button">Back</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
